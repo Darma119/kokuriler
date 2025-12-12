@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ensiklopedia Budaya Indonesia</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Ensiklopedia Budaya Indonesia</h1>
+    <p>Mengenal Keindahan Budaya Nusantara</p>
+</header>
+
+<div class="welcome">
+    <h2>Selamat Datang!</h2>
+    <p>Jelajahi beragam budaya Indonesia melalui tarian, rumah adat, alat musik, dan kesenian lainnya.</p>
+</div>
+
+<section class="search-box">
+    <input type="text" id="searchInput" placeholder="Cari budaya... (misal: Tari Piring)">
+</section>
+
+<!-- DROPDOWN MENU -->
+<section class="dropdown">
+    <select id="kategoriSelect" onchange="filterDropdown()">
+        <option value="semua">Semua Kategori</option>
+        <option value="tarian">Tarian</option>
+        <option value="rumah">Rumah Adat</option>
+        <option value="alat">Alat Musik</option>
+        <option value="kesenian">Kesenian Lain</option>
+    </select>
+</section>
+
+<section id="cultureList" class="culture-list"></section>
+
+<!-- MODAL DETAIL -->
+<div id="modalBg" class="modal-bg">
+    <div class="modal" id="modalContent"></div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
